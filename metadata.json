@@ -1,0 +1,6 @@
+{
+  "name": "SchoolSphere",
+  "description": "Multi-tenant school portal for teachers, parents, admins, and principals with attendance, marks, discipline, fees, notices, and AI Early Support Insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
